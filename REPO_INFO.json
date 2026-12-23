@@ -1,0 +1,14 @@
+{
+  "name": "mall-swarm-doc",
+  "system": "mall-swarm",
+  "role": "DOC",
+  "description": "系统文档与数据/配置资产：document/ 文档（部署、架构、说明）、docker 与 k8s 部署脚本、sql/mall.sql 数据库初始化脚本、config/ Nacos 配置中心各服务配置文件。",
+  "techStack": "Markdown / YAML / MySQL SQL / Docker Compose",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "",
+  "testCommand": "",
+  "dependsOn": [],
+  "modules": [],
+  "language": "Markdown/SQL/YAML"
+}
